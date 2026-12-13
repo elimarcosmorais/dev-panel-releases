@@ -64,10 +64,20 @@ firewall do provedor da VPS.
 
 ## Atualizar
 
-Atualizar é repetir os comandos de [Instalar](#instalar): eles baixam e conferem a última versão,
-e o `install`, numa máquina que já tem o painel, troca o binário e os serviços e reinicia. Os
-dados, a porta, a entrada de segurança e os usuários ficam como estão, e nenhuma senha nova é
-gerada.
+**Pelo painel:** abra **Configurações › Sobre**. "Verificar atualizações" mostra a última versão e
+as novidades dela, e "Atualizar" faz uma cópia do painel nos destinos do backup que estiverem
+ligados, baixa a versão nova, confere o arquivo pelo `.sha256` e reinicia os serviços. A página
+recarrega sozinha quando o painel volta.
+
+O painel também procura a versão nova uma vez por dia e avisa na barra lateral. A chave "Procurar
+atualizações", em Configurações › Global › Servidor, liga e desliga essa procura.
+
+**Pelo terminal:** repita os comandos de [Instalar](#instalar). Eles baixam e conferem a última
+versão, e o `install`, numa máquina que já tem o painel, troca o binário e os serviços e reinicia.
+A versão 0.1.0 ainda não tem a aba Sobre: a partir dela, atualize assim.
+
+Das duas formas, os dados, a porta, a entrada de segurança e os usuários ficam como estão, e
+nenhuma senha nova é gerada.
 
 Para ver a versão instalada, antes e depois:
 
